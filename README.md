@@ -4,6 +4,8 @@ The server plugin for [K9 Mod](https://steamcommunity.com/sharedfiles/filedetail
 
 **[Download K9-Mod-Plugin.zip](../../releases/latest/download/K9-Mod-Plugin.zip)**
 
+By downloading, you agree to the [UVantage Terms of Service](https://uvantage.net/terms).
+
 Only the server installs this. Players just need the Workshop mod.
 
 ## Install
